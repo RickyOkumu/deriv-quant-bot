@@ -1,0 +1,21 @@
+api_token: "kWvjRyJgpGHzipT"
+account_id: ""  # Auto-detected
+
+# Trading symbols (Deriv synthetic indices)
+symbols:
+  - "R_100"      # Volatility 100
+  - "R_75"       # Volatility 75  
+  - "BOOM1000"   # Boom 1000
+  - "CRASH1000"  # Crash 1000
+  - "JD100"      # Jump 100
+  - "STP100"     # Step 100
+
+trade_amount: 1    # USD per trade
+duration: 5        # Contract duration
+duration_unit: "t" # t=ticks, s=seconds, m=minutes
+
+# Risk settings (ADJUST CAREFULLY)
+risk_params:
+  max_trade_percent: 0.02   # 2% per trade MAX
+  max_daily_loss: 0.05      # 5% daily loss limit
+  min_confidence: 0.65      # 65% minimum confidence
